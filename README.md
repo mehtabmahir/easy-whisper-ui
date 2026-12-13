@@ -14,8 +14,8 @@ EasyWhisperUI brings local Whisper transcription, a real-time **Transcript Reade
 
 | Platform | Requirements | Download |
 | --- | --- | --- |
-| Windows | Windows 10/11, x64 | [3.2.0 installer](https://github.com/mehtabmahir/easy-whisper-ui/releases/download/v3.2.0/EasyWhisperUI-Setup-3.2.0-win-x64.exe) |
-| macOS | macOS 13+, Apple Silicon | [3.2.1 DMG](https://github.com/mehtabmahir/easy-whisper-ui/releases/download/v3.2.0/EasyWhisperUI-3.2.1-macOS-arm64.dmg) |
+| Windows | Windows 10/11, x64 | [3.2.1 installer](https://github.com/mehtabmahir/easy-whisper-ui/releases/download/v3.2.1/EasyWhisperUI-Setup-3.2.1-win-x64.exe) |
+| macOS | macOS 13+, Apple Silicon | [3.2.1 DMG](https://github.com/mehtabmahir/easy-whisper-ui/releases/download/v3.2.1/EasyWhisperUI-3.2.1-macOS-arm64.dmg) |
 | Linux | Beta; tested on Ubuntu | 3.2 pending; [previous releases](https://github.com/mehtabmahir/easy-whisper-ui/releases) |
 
 Windows uses Vulkan on supported GPUs; macOS uses Metal. CPU-only processing is also available.
